@@ -2307,7 +2307,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Sovereign bond valuation, FINRA TRACE debt radar, OFAC screening, and clearing fee modeling with x402 payments.
 - [askdatacenter](https://askdatacenter.com) `https://askdatacenter.com/mcp`
   [![askdatacenter MCP connector](https://glama.ai/mcp/connectors/com.askdatacenter/hub/badges/score.svg)](https://glama.ai/mcp/connectors/com.askdatacenter/hub)
-  🔓 - Search and read tens of thousands of open public datasets (economy, energy, housing, crime) with sources cited.
+  🔓 - Search open public datasets (economy, energy, housing, crime) and read their rows, with sources cited.
 - [Ärikratt](https://arikratt.ee/en/mcp) `https://arikratt.ee/mcp`
   [![Ärikratt MCP connector](https://glama.ai/mcp/connectors/ee.arikratt/arikratt/badges/score.svg)](https://glama.ai/mcp/connectors/ee.arikratt/arikratt)
   🔐 - Estonian companies, EMTAK sectors, regions, grants, open calls and public procurement from official registers.
